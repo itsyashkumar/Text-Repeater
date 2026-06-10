@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Repeater - Beautiful Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✨ Text Repeater</h1>
+            <p>Write any text and repeat it as many times as you want!</p>
+        </div>
+
+        <div class="input-row">
+            <div class="input-group">
+                <label for="textInput">Your Text</label>
+                <input 
+                    type="text" 
+                    id="textInput" 
+                    placeholder="e.g., I love you"
+                    autocomplete="off"
+                >
+            </div>
+            <div class="input-group">
+                <label for="countInput">How Many Times?</label>
+                <input 
+                    type="number" 
+                    id="countInput" 
+                    placeholder="e.g., 100"
+                    min="1"
+                    max="10000"
+                    value="1"
+                    autocomplete="off"
+                >
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="generate-btn" onclick="generateText()">Generate 🚀</button>
+            <button class="clear-btn" onclick="clearAll()">Clear 🗑️</button>
+        </div>
+
+        <div class="output-section">
+            <div class="output-label">Generated Text:</div>
+            <div class="output-box" id="outputBox"></div>
+            <button class="copy-btn" id="copyBtn" onclick="copyToClipboard()">📋 Copy to Clipboard</button>
+            <div class="stats" id="stats" style="display: none;">
+                <div class="stat-item">
+                    <div class="emoji">📝</div>
+                    <div class="stat-label">Repetitions</div>
+                    <div class="stat-value" id="statCount">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="emoji">🔤</div>
+                    <div class="stat-label">Characters</div>
+                    <div class="stat-value" id="statChars">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="emoji">📊</div>
+                    <div class="stat-label">Words</div>
+                    <div class="stat-value" id="statWords">0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
