@@ -1,2 +1,2 @@
 # Text-Repeater
-Developed a responsive web application using HTML, CSS, and JavaScript that instantly generates multiple copies of user-entered text. Features customizable repetition counts, real-time output generation, and one-click copy-to-clipboard functionality for improved productivity and user experience.
+Developed a web-based Text Repeater application that allows users to generate multiple copies of any text instantly. The application provides customizable repetition counts, real-time output generation, and a simple, responsive user interface for a smooth user experience. Built using HTML, CSS, and JavaScript, the project demonstrates proficiency in DOM manipulation, user input handling, and front-end web development.
